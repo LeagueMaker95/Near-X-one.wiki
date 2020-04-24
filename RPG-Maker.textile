@@ -1,11 +1,17 @@
-Bonjour,
-Aimez-vous tester un jeu vidéo RPG?
-Eh bien,il y a des forums et mon jeu: _Near X one_(il n'est pas encore terminer)
-"Lien vers un forum":http://www.rpg-maker.fr/jeux.html
-Eh si vous en créez un?
-Le logiciel idéal(en 2D) est "ici":https://www.rpgmakerweb.com/languages/fr
-Moi personnellement, je me suis orienter vers rpg maker vx ace car c'est le plus facile d'utilisation, nous pouvons créer
-des système complexe...etc Mais toute fois *RPG Maker* a plusieurs versions: RPG Maker XP,RPG Maker VX,(qui a une légère différence avec RPG Maker VX ace) RPG Maker 2003, RPG Maker 2000, RPG Maker 95...etc
-Bon développement de jeu!
+Hello,
+
+Do you like to test an RPG video game?
+Well, there are forums and my game: Near X one.(still not finished)
+"Link to a forum":http://www.rpg-maker.fr/jeux.html
+
+*What if you create one?*
+
+The ideal software (in 2D) is "here":https://www.rpgmakerweb.com/languages/fr
+Personally, I've turned to rpg maker vx ace because it's the easiest to use, we can create
+complex systems...etc however *RPG Maker* has several versions: RPG Maker XP, RPG Maker VX, (which has a slight difference with RPG Maker VX ace) RPG Maker 2003, RPG Maker 2000, RPG Maker 95...etc
+
+Good game development!
+
+
 
 
