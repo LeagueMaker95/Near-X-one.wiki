@@ -7,5 +7,5 @@ Le logiciel idéal(en 2D) est "ici":https://www.rpgmakerweb.com/languages/fr
 Moi personnellement, je me suis orienter vers rpg maker vx ace car c'est le plus facile d'utilisation, nous pouvons créer
 des système complexe...etc Mais toute fois *RPG Maker* a plusieurs versions: RPG Maker XP,RPG Maker VX,(qui a une légère différence avec RPG Maker VX ace) RPG Maker 2003, RPG Maker 2000, RPG Maker 95...etc
 Bon développement de jeu!
-!https://d3tg06jbotvai2.cloudfront.net/game_tetiere/upload/gameimage/file/32984.jpeg(Image)!
+
 
